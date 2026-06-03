@@ -1,0 +1,7 @@
+numpy>=1.24
+# real-model experiments only (not needed for the core instrument or tests):
+torch>=2.1
+transformers>=4.40
+accelerate>=0.30
+# optional, for the full-pipeline GPTQ cross-check (Track 2); Linux recommended:
+# gptqmodel>=7.0

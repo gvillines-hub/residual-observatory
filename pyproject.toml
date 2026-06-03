@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "residual-observatory"
+version = "0.7.0"
+description = "Substrate-independent instrument for measuring compression residuals and cross-layer quantization-error interaction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+models = ["torch>=2.1", "transformers>=4.40", "accelerate>=0.30"]
+
+[tool.setuptools]
+packages = ["residual_observatory", "residual_observatory.tests"]
